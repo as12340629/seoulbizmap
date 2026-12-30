@@ -3,7 +3,7 @@ function App() {
 
   return (
     <div>
-      <h1>React-Stater Kit</h1>
+      <h1>seoulbizmap-front</h1>
     </div>
   )
 }
