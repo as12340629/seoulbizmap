@@ -1,4 +1,4 @@
-# react-ts-starter
+# seoulbizmap-front
 
 React + Vite + TypeScript + Tailwind CSS + shadcn/ui + lucide-react 시작 템플릿
 
